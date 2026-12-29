@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'piada', aliases: [], category: 'brincadeiras', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); await ctx.reply(cartao('PIADA', ['𖦹 ' + ["Por que o computador foi ao médico? Porque estava com vírus.","O que o zero disse para o oito? Bela cintura!","Por que a galinha atravessou a rua? Para chegar ao outro lado."][Math.floor(Math.random()*3)]])); } };

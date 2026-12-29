@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'calc', aliases: [], category: 'utils', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const expr = ctx.argsText; if (!expr || !/^[0-9+\-*/(). %]+$/.test(expr)) return ctx.reply(cartao('CALCULADORA', ['Uso: ' + ctx.prefix + 'calc <expressão> ex: 2+2*3'])); try { const v = Function('return (' + expr + ')')(); await ctx.reply(cartao('CALCULADORA', ['𖦹 ' + expr + ' = ' + v])); } catch(e){ await ctx.reply(cartao('ERROR', ['Expressão inválida.'])); } } };

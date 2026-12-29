@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'rank', aliases: [], category: 'jogos', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); await ctx.reply(cartao('RANKING', (() => { const R = require('../../sistema/database'); const { lerJson } = R; const d = lerJson('config/ranking.json', {}); const top = Object.entries(d).sort((a,b)=>b[1]-a[1]).slice(0,10); return top.length ? top.map(([j,p],i)=>'𖦹 '+(i+1)+'. @'+j.split('@')[0]+' — '+p+' pts') : ['Nenhuma pontuação ainda. Jogue quiz/adivinha/forca!']; })())); } };

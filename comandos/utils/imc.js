@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'imc', aliases: [], category: 'utils', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const peso = parseFloat((ctx.args[0]||'').replace(',','.')); const alt = parseFloat((ctx.args[1]||'').replace(',','.')); if (!peso || !alt) return ctx.reply(cartao('IMC', ['Uso: ' + ctx.prefix + 'imc <peso> <altura> ex: 70 1.75'])); const imc = peso/(alt*alt); await ctx.reply(cartao('IMC', ['𖦹 IMC: ' + imc.toFixed(2), '𖦹 ' + (imc<18.5?'Abaixo do peso':imc<25?'Normal':imc<30?'Sobrepeso':'Obesidade')])); } };

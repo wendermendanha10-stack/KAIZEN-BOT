@@ -1,0 +1,22 @@
+{
+  "name": "kaizen-bot",
+  "version": "1.0.0",
+  "description": "『 改 善 』 K A I Z E N Bot 1.0.0 — Wender Dev",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node scripts/check.js",
+    "test": "node scripts/test.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.3.1",
+    "axios": "^1.7.9",
+    "ffmpeg-static": "^5.2.0",
+    "pino": "^9.5.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.5"
+  },
+  "license": "MIT"
+}

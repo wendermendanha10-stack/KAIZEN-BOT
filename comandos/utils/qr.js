@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'qr', aliases: [], category: 'utils', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const texto = ctx.argsText; if (!texto) return ctx.reply(cartao('QR CODE', ['Uso: ' + ctx.prefix + 'qr <texto>'])); try { const qrcode = require('qrcode-terminal'); let out = ''; qrcode.generate(texto, { small: true }, (s) => { out = s; }); await ctx.reply('『 改 善 』 K A I Z E N\n\n𖦹 QR CODE\n\n' + out + '\n改善は無限。'); } catch(e){ await ctx.reply(cartao('ERROR', ['Falha ao gerar QR.'])); } } };

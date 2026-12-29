@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'listaradmins', aliases: [], category: 'admin', adminOnly: true, groupOnly: true, execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); try { const m = await ctx.sock.groupMetadata(ctx.chatJid); const admins = m.participants.filter(p=>p.admin); await ctx.sock.sendMessage(ctx.chatJid, { text: cartao('ADMINS', admins.map(p=>'𖦹 @'+p.id.split('@')[0])), mentions: admins.map(p=>p.id) }); } catch(e){ await ctx.reply(cartao('ERROR',[e.message.slice(0,300)])); } } };

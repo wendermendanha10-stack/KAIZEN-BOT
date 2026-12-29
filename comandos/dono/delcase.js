@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'delcase', aliases: [], category: 'dono', ownerOnly: true, execute: async (ctx) => { const AC = require('../../sistema/addcase'); const { cartao } = require('../../sistema/identidade-visual'); const nome = ctx.args[0]; if (!nome) return ctx.reply(cartao('DELCASE', ['Uso: ' + ctx.prefix + 'delcase <nome>'])); const r = AC.remover(nome); if (r.ok) ctx.registry.carregarTudo(); await ctx.reply(cartao(r.ok ? 'ADDCASE REMOVED' : 'ERROR', [r.ok ? '𖦹 Comando : ' + nome : r.erro])); } };

@@ -1,0 +1,61 @@
+{
+  "120207999999999999@g.us": {},
+  "120207000000000004@g.us": {
+    "5511888888888@s.whatsapp.net": {
+      "count": 8,
+      "historico": [
+        {
+          "em": 1798481948501,
+          "motivo": "antimidia"
+        },
+        {
+          "em": 1798481948502,
+          "motivo": "antimidia"
+        },
+        {
+          "em": 1798482046602,
+          "motivo": "antimidia"
+        },
+        {
+          "em": 1798482046603,
+          "motivo": "antimidia"
+        },
+        {
+          "em": 1798482053551,
+          "motivo": "antimidia"
+        },
+        {
+          "em": 1798482053552,
+          "motivo": "antimidia"
+        },
+        {
+          "em": 1798482063422,
+          "motivo": "antimidia"
+        },
+        {
+          "em": 1798482063423,
+          "motivo": "antimidia"
+        }
+      ]
+    }
+  },
+  "120207000000000005@g.us": {
+    "5511888888888@s.whatsapp.net": {
+      "count": 3,
+      "historico": [
+        {
+          "em": 1798482063425,
+          "motivo": "antipalavra"
+        },
+        {
+          "em": 1798482063425,
+          "motivo": "antipalavra"
+        },
+        {
+          "em": 1798482063426,
+          "motivo": "antipalavra"
+        }
+      ]
+    }
+  }
+}

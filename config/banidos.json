@@ -1,0 +1,738 @@
+{
+  "120207000000000006@g.us": {
+    "5511777777777@s.whatsapp.net": {
+      "jid": "5511777777777@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948507,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798481948507,
+          "acao": "unban",
+          "por": "5511@s.whatsapp.net"
+        },
+        {
+          "em": 1798482046608,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798482046608,
+          "acao": "unban",
+          "por": "5511@s.whatsapp.net"
+        },
+        {
+          "em": 1798482053556,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798482053557,
+          "acao": "unban",
+          "por": "5511@s.whatsapp.net"
+        },
+        {
+          "em": 1798482063427,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798482063428,
+          "acao": "unban",
+          "por": "5511@s.whatsapp.net"
+        }
+      ],
+      "banidoEm": 1798482063427,
+      "por": "5511@s.whatsapp.net",
+      "desbanidoEm": 1798482063428
+    }
+  },
+  "120207000000000006B@g.us": {
+    "5511777777777@s.whatsapp.net": {
+      "jid": "5511777777777@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948507,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798481948508,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046608,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798482046609,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053557,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798482053558,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063428,
+          "acao": "ban",
+          "por": "5511@s.whatsapp.net",
+          "motivo": ""
+        },
+        {
+          "em": 1798482063429,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063428,
+      "por": "5511@s.whatsapp.net",
+      "desbanidoEm": 1798482063429
+    }
+  },
+  "120207000000000006C@g.us": {
+    "5511777000000@s.whatsapp.net": {
+      "jid": "5511777000000@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948508,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948511,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046609,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046612,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053558,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053561,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063429,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063432,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063429,
+      "desbanidoEm": 1798482063432
+    },
+    "5511777000001@s.whatsapp.net": {
+      "jid": "5511777000001@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948509,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948511,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046610,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046612,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053558,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053561,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063430,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063432,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063430,
+      "desbanidoEm": 1798482063432
+    },
+    "5511777000002@s.whatsapp.net": {
+      "jid": "5511777000002@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948509,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948511,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046610,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046612,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053559,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053561,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063430,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063433,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063430,
+      "desbanidoEm": 1798482063433
+    },
+    "5511777000003@s.whatsapp.net": {
+      "jid": "5511777000003@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948509,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948511,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046610,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046612,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053559,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053562,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063430,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063433,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063430,
+      "desbanidoEm": 1798482063433
+    },
+    "5511777000004@s.whatsapp.net": {
+      "jid": "5511777000004@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948509,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948512,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046610,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046613,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053559,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053562,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063430,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063433,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063430,
+      "desbanidoEm": 1798482063433
+    },
+    "5511777000005@s.whatsapp.net": {
+      "jid": "5511777000005@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948509,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948512,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046610,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046613,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053559,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053562,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063430,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063433,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063430,
+      "desbanidoEm": 1798482063433
+    },
+    "5511777000006@s.whatsapp.net": {
+      "jid": "5511777000006@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948509,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948512,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046611,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046613,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053559,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053562,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063431,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063433,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063431,
+      "desbanidoEm": 1798482063433
+    },
+    "5511777000007@s.whatsapp.net": {
+      "jid": "5511777000007@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948509,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948512,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046611,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046613,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053560,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053563,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063431,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063434,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063431,
+      "desbanidoEm": 1798482063434
+    },
+    "5511777000008@s.whatsapp.net": {
+      "jid": "5511777000008@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948510,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948512,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046611,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046613,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053560,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053563,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063431,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063434,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063431,
+      "desbanidoEm": 1798482063434
+    },
+    "5511777000009@s.whatsapp.net": {
+      "jid": "5511777000009@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948510,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948513,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046611,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046614,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053560,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053563,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063431,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063434,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063431,
+      "desbanidoEm": 1798482063434
+    },
+    "5511777000010@s.whatsapp.net": {
+      "jid": "5511777000010@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948510,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948513,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046611,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046614,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053560,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053563,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063431,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063434,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063431,
+      "desbanidoEm": 1798482063434
+    },
+    "5511777000011@s.whatsapp.net": {
+      "jid": "5511777000011@s.whatsapp.net",
+      "ativo": false,
+      "historico": [
+        {
+          "em": 1798481948510,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798481948513,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482046611,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482046614,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482053560,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482053563,
+          "acao": "unban",
+          "por": null
+        },
+        {
+          "em": 1798482063432,
+          "acao": "ban",
+          "por": null,
+          "motivo": ""
+        },
+        {
+          "em": 1798482063435,
+          "acao": "unban",
+          "por": null
+        }
+      ],
+      "banidoEm": 1798482063432,
+      "desbanidoEm": 1798482063435
+    }
+  }
+}

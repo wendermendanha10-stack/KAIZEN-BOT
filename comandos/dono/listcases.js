@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'listcases', aliases: [], category: 'dono', ownerOnly: true, execute: async (ctx) => { const AC = require('../../sistema/addcase'); const { cartao } = require('../../sistema/identidade-visual'); const l = AC.listar(); await ctx.reply(l.length ? cartao('ADDCASE LIST', l.map(c => '𖦹 ' + c.nome + ' [' + c.menu + '/' + c.categoria + ']')) : cartao('ADDCASE LIST', ['Nenhum comando via addcase.'])); } };

@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'regra3', aliases: [], category: 'utils', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const v = ctx.args.map(x=>parseFloat(String(x).replace(',','.'))); if (v.length<3 || v.some(isNaN)) return ctx.reply(cartao('REGRA DE 3', ['Uso: ' + ctx.prefix + 'regra3 <a> <b> <c>  (a está para b assim como c está para x)'])); await ctx.reply(cartao('REGRA DE 3', ['𖦹 x = ' + (v[1]*v[2]/v[0]).toFixed(4)])); } };

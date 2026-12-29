@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'juros', aliases: [], category: 'utils', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const c = parseFloat(ctx.args[0]); const i = parseFloat(ctx.args[1])/100; const t = parseFloat(ctx.args[2]); if ([c,i,t].some(isNaN)) return ctx.reply(cartao('JUROS', ['Uso: ' + ctx.prefix + 'juros <capital> <taxa%> <tempo>'])); await ctx.reply(cartao('JUROS', ['𖦹 Juros: R$ ' + (c*i*t).toFixed(2), '𖦹 Total: R$ ' + (c + c*i*t).toFixed(2)])); } };

@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'listarmembros', aliases: [], category: 'admin', adminOnly: true, groupOnly: true, execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); try { const m = await ctx.sock.groupMetadata(ctx.chatJid); await ctx.reply(cartao('MEMBROS', ['𖦹 Total: ' + m.participants.length])); } catch(e){ await ctx.reply(cartao('ERROR',[e.message.slice(0,300)])); } } };

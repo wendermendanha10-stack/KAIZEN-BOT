@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'verdade', aliases: [], category: 'brincadeiras', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); await ctx.reply(cartao('VERDADE OU DESAFIO', ['𖦹 Verdade: ' + ["Qual foi a coisa mais engraçada que já aconteceu com você?","Se pudesse viajar no tempo, para onde iria?","Qual é o seu maior sonho?"][Math.floor(Math.random()*3)]])); } };

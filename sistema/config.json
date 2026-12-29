@@ -1,0 +1,31 @@
+{
+  "botName": "『 改 善 』 K A I Z E N",
+  "system": "Kaizen Bot",
+  "version": "1.0.0",
+  "creator": "Wender Dev",
+  "ownerNumber": "5521995170027",
+  "ownerName": "Wender Dev",
+  "prefixes": [
+    ".",
+    "/",
+    "!"
+  ],
+  "multiPrefix": false,
+  "aluguelObrigatorio": true,
+  "aluguelGruposIgnorados": [],
+  "verificadoPadrao": false,
+  "welcome": true,
+  "farewell": true,
+  "welcomeMessage": "『 改 善 』 K A I Z E N\n\n𖦹 WELCOME\n\nBem-vindo(a), @user!\nLeia as regras do grupo.\n\n改善は無限。",
+  "farewellMessage": "『 改 善 』 K A I Z E N\n\n𖦹 FAREWELL\n\n@user saiu do grupo.\n\n改善は無限。",
+  "regrasPadrao": "『 改 善 』 K A I Z E N\n\n𖦹 GROUP RULES\n\n1. Respeite todos os membros.\n2. Sem links sem autorização.\n3. Sem spam ou flood.\n4. Sem conteúdo ofensivo.\n\n改善は無限。",
+  "antispam": {
+    "maxPor10s": 8
+  },
+  "openai": {
+    "model": "gpt-4o-mini",
+    "apiKeyEnv": "OPENAI_API_KEY"
+  },
+  "creatorPhone": "5521995170027",
+  "creatorInstagram": "wenzx_21"
+}

@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'gerarsenha', aliases: [], category: 'ferramentas', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const tam = Math.min(64, parseInt(ctx.args[0]) || 16); const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!@#$%'; let s = ''; for (let i=0;i<tam;i++) s += chars[Math.floor(Math.random()*chars.length)]; await ctx.reply(cartao('SENHA GERADA', ['𖦹 ' + s])); } };

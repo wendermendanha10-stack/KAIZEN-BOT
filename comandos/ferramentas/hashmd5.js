@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'hashmd5', aliases: [], category: 'ferramentas', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const crypto = require('crypto'); if (!ctx.argsText) return ctx.reply(cartao('MD5', ['Uso: ' + ctx.prefix + 'hashmd5 <texto>'])); await ctx.reply(cartao('MD5', ['𖦹 ' + crypto.createHash('md5').update(ctx.argsText).digest('hex')])); } };

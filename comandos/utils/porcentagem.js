@@ -1,0 +1,2 @@
+'use strict';
+module.exports = { name: 'porcentagem', aliases: [], category: 'utils', execute: async (ctx) => { const { cartao } = require('../../sistema/identidade-visual'); const m = ctx.argsText.match(/([\d.,]+)\s*(?:%|por cento)?\s*(?:de|of)?\s*([\d.,]+)?/i); if (!m) return ctx.reply(cartao('PORCENTAGEM', ['Uso: ' + ctx.prefix + 'porcentagem 10% de 200'])); const a = parseFloat(m[1].replace(',','.')); const b = m[2] ? parseFloat(m[2].replace(',','.')) : 100; await ctx.reply(cartao('PORCENTAGEM', ['𖦹 ' + a + '% de ' + b + ' = ' + (a*b/100)])); } };
